@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#cabeçalho{
+    background-color: blue;
+}
+
+#Título{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    height: 80px;
+    text-decoration: underline;
+    padding-top: 40px;
+    margin: 0;
+}
+
+#Subtítulo{
+    text-align: center;
+    padding-bottom: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    font-style: italic;
+
+}
+
+nav{
+    background-color: antiquewhite;
+    height: 30px;
+    font-family: sans-serif;
+    text-align: center;
+    padding-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+}
